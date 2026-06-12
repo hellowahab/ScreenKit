@@ -1,0 +1,5 @@
+<resources>
+    <!-- Base application theme. Compose handles all in-app theming; this is the
+         launch theme and intentionally has no ActionBar. -->
+    <style name="Theme.ScreenKit" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
